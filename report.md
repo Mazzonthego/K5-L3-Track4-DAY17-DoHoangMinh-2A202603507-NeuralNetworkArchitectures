@@ -65,7 +65,7 @@ Số đo qua ba seed (trung bình ± độ lệch chuẩn):
 | **cnn w16-flatten-aug2 (chọn)** | **98.63 ± 0.15** | **92.45 ± 1.54** | **98.89 ± 0.05** | **93.04 ± 1.84** | 20.490 | 0.484 | 50.3 |
 | cnn w8-flatten-aug2 (rẻ hơn) | 97.91 ± 0.09 | 90.02 ± 0.76 | 98.51 ± 0.07 | 90.99 ± 0.64 | 9.098 | 0.402 | 24.4 |
 
-So cùng seed: `val_acc` của cấu hình chọn không thấp hơn CNN gốc (98.63 so với 98.09) và `val_shift4` cao hơn 31.9 điểm; độ lệch chuẩn qua ba seed của `val_shift4` là 1.54 điểm, tức lớn hơn nhiều so với mức chênh lệch so với CNN gốc, nên kết luận "chịu dịch tốt hơn" là có cơ sở. Đánh đổi: tham số tăng 2.25 lần, thời gian train tăng 2.07 lần, độ trễ dự đoán p95 (trung vị qua ba seed) tăng từ 0.385 lên 0.484 ms, p50 tăng từ 0.305 lên 0.413 ms — vẫn rất nhỏ, nên vẫn dùng được trên thiết bị biên.
+So cùng seed: `val_acc` của cấu hình chọn không thấp hơn CNN gốc (98.63 so với 98.09) và `val_shift4` cao hơn 31.9 điểm; mức chênh lệch 31.9 điểm lớn hơn khoảng 20 lần so với độ lệch chuẩn qua ba seed của `val_shift4` (1.54 điểm), nên kết luận "chịu dịch tốt hơn" là có cơ sở chứ không chỉ là nhiễu seed. Đánh đổi: tham số tăng 2.25 lần, thời gian train tăng 2.07 lần, độ trễ dự đoán p95 (trung vị qua ba seed) tăng từ 0.385 lên 0.484 ms, p50 tăng từ 0.305 lên 0.413 ms — vẫn rất nhỏ, nên vẫn dùng được trên thiết bị biên.
 
 ## 5. Bonus · Diffusion (200 / 20 / 5 lần gọi mạng)
 
