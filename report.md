@@ -1,6 +1,13 @@
 # Báo cáo Day 17 · K5 L3 · Track 4 — Viết và kiểm thử MLP, CNN
+Họ và tên: Đỗ Hoàng Minh
 
-Cấu hình máy: CPU (không GPU), Windows, `torch 2.15.0+cpu`. Mọi lượt dùng cùng `n_train = 55.000` ảnh train, 2 epoch (trừ lượt `ep4`), seed 0/1/2. Số đo lấy từ `results.csv` do chính mã trong repo sinh ra.
+MSSV: 2A202503507
+
+Cấu hình máy: CPU (không GPU), Windows, `torch 2.15.0+cpu`. 
+
+Mọi lượt dùng cùng `n_train = 55.000` ảnh train, 2 epoch (trừ lượt `ep4`), seed 0/1/2. 
+
+Số đo lấy từ `results.csv` do chính mã trong repo sinh ra.
 
 ## 1. MLP và CNN: số tham số, độ chính xác, vai trò của kernel dùng chung
 
