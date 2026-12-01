@@ -8,8 +8,11 @@ def attention(q, k, v):
     """Scaled dot-product attention.
     q, k, v: (batch, heads, tokens, d_head). Returns (batch, heads, tokens, d_head).
     """
-    # TODO-A (attention): write your code here (see README).
-    raise NotImplementedError("TODO-A (attention)")
+    # TODO-A (attention): scores = q·kᵀ / sqrt(d_head), softmax theo hàng, nhân v
+    d_head = q.shape[-1]
+    scores = (q @ k.transpose(-2, -1)) / math.sqrt(d_head)      # (B, heads, Tq, Tk)
+    weights = torch.softmax(scores, dim=-1)
+    return weights @ v                                        # (B, heads, Tq, d_head)
 
 
 class SelfAttention(nn.Module):
